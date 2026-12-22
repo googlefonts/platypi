@@ -45,7 +45,7 @@ gflanguages==0.5.17
 gfsubsets==2024.1.22.post2
 gftools==0.9.45
 gitdb==4.0.11
-GitPython==3.1.41
+GitPython==3.2.1
 glyphsets==0.6.11
 glyphsLib==6.6.3
 h11==0.14.0
